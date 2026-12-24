@@ -1,0 +1,34 @@
+<div align="center">
+
+# 🍞 Squishy Blind Box
+
+**包装入りスクイーズのブラインドボックス収集ゲーム。出てきた子はそのまま押して遊べる。**
+
+![Squishy Blind Box](og.svg)
+
+[![Play on GitHub Pages](https://img.shields.io/badge/▶_Play-GitHub_Pages-ff8fb2?style=for-the-badge)](https://syj-2006.github.io/squishy-blind-box/)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm_Noncommercial-blue?style=for-the-badge)](LICENSE)
+
+[中文](README.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md)
+
+</div>
+
+---
+
+- 🎁 12種＋全員集合、レア度、15回天井
+- 👆 本物のへこみ変形（WebGL）、ビニールの音＋振動
+- 📅 毎日限定Museカード、チェックイン、デイリークエスト
+- 🌐 ゲーム内4言語対応
+
+▶ 遊ぶ: https://syj-2006.github.io/squishy-blind-box/
+
+---
+
+## 関連作品
+
+- 🍡 [Tanghulu Blind Box](https://github.com/syj-2006/tanghulu-blind-box) · [Lite](https://github.com/syj-2006/tanghulu-blind-box-lite)
+- 🍞 [Squishy Blind Box](https://github.com/syj-2006/squishy-blind-box) · [Lite](https://github.com/syj-2006/squishy-blind-box-lite)
+
+## ライセンス
+
+[PolyForm Noncommercial 1.0.0](LICENSE) — 遊ぶ・学ぶ・改造して楽しむのは自由。公開共有時は作者名を表記、商用は事前に連絡を。
